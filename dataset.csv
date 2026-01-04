@@ -1,0 +1,601 @@
+occasion,outfit_type,outfit_color,skin_tone,undertone,palette
+Party,Blazer,Yellow,Tan,Cool,Glam Dark
+Festival,Skirt,Turquoise,Medium,Cool,Festive Pop
+Date,Crop Top,Gold,Olive,Neutral,Date Night Rose
+Photoshoot,Lounge,Grey,Tan,Cool,Soft Pastel
+Date,Hoodie,Navy,Olive,Cool,Date Night Rose
+Office,Jumpsuit,Mint,Tan,Cool,Office Neutral
+Wedding,Hoodie,Emerald,Medium,Cool,Festive Pop
+Office,Crop Top,Maroon,Tan,Warm,Office Neutral
+Casual,Lounge,Peach,Tan,Cool,Street Cool
+Office,Hoodie,Maroon,Deep,Neutral,Office Neutral
+Office,Hoodie,Beige,Tan,Neutral,Office Neutral
+Casual,Lounge,Peach,Olive,Cool,Street Cool
+Festival,Saree,Grey,Fair,Cool,Festive Pop
+Photoshoot,Jumpsuit,Peach,Deep,Cool,Soft Pastel
+Office,Jumpsuit,Orange,Deep,Warm,Office Neutral
+Office,Hoodie,Emerald,Deep,Cool,Office Neutral
+Wedding,Jumpsuit,Teal,Tan,Cool,Festive Pop
+Beach,Dress,Blue,Medium,Cool,Beach Bright
+Gym,Skirt,Plum,Tan,Warm,Street Cool
+Date,Lehenga,Pink,Fair,Cool,Date Night Rose
+Festival,Top,Peach,Deep,Warm,Festive Pop
+Gym,Lehenga,Pink,Olive,Warm,Street Cool
+Date,Blazer,Black,Olive,Cool,Date Night Rose
+College,Jeans,Pink,Fair,Neutral,Fresh Minimal
+Club,Hoodie,Navy,Deep,Cool,Bold Jewel
+Casual,Crop Top,Blue,Tan,Cool,Street Cool
+College,Lounge,Black,Olive,Cool,Fresh Minimal
+Casual,Jeans,Pink,Medium,Warm,Street Cool
+Party,Dress,Pink,Medium,Neutral,Glam Dark
+Photoshoot,Top,Olive,Medium,Cool,Soft Pastel
+Casual,Dress,Pink,Fair,Neutral,Street Cool
+Photoshoot,Top,Pink,Deep,Neutral,Soft Pastel
+Wedding,Saree,Red,Fair,Cool,Festive Pop
+Casual,Lehenga,Lavender,Olive,Cool,Street Cool
+Wedding,Crop Top,Grey,Fair,Neutral,Festive Pop
+Office,Saree,Pink,Tan,Warm,Office Neutral
+College,Crop Top,Emerald,Deep,Warm,Fresh Minimal
+Beach,Jumpsuit,Silver,Tan,Cool,Beach Bright
+Festival,Saree,Lavender,Deep,Warm,Festive Pop
+Date,Hoodie,Blue,Olive,Cool,Date Night Rose
+Date,Skirt,Maroon,Fair,Neutral,Date Night Rose
+Beach,Dress,Black,Medium,Cool,Beach Bright
+Festival,Skirt,Yellow,Olive,Cool,Festive Pop
+Wedding,Lehenga,Turquoise,Tan,Warm,Festive Pop
+Festival,Saree,Green,Medium,Cool,Festive Pop
+Office,Crop Top,Gold,Olive,Warm,Office Neutral
+Festival,Skirt,Olive,Medium,Neutral,Festive Pop
+Club,Lehenga,Olive,Deep,Cool,Bold Jewel
+Party,Crop Top,Grey,Olive,Warm,Glam Dark
+Party,Dress,Yellow,Fair,Neutral,Glam Dark
+Club,Lehenga,Brown,Deep,Warm,Bold Jewel
+Office,Crop Top,Maroon,Fair,Neutral,Office Neutral
+College,Top,White,Medium,Cool,Fresh Minimal
+Date,Saree,Cream,Deep,Cool,Date Night Rose
+Casual,Lehenga,Pink,Deep,Warm,Street Cool
+Wedding,Crop Top,Orange,Deep,Cool,Festive Pop
+Wedding,Saree,Mint,Medium,Neutral,Festive Pop
+Festival,Saree,Emerald,Deep,Warm,Festive Pop
+Photoshoot,Top,Teal,Medium,Warm,Soft Pastel
+Gym,Crop Top,Green,Deep,Warm,Street Cool
+Wedding,Top,Plum,Olive,Cool,Festive Pop
+Festival,Blazer,Black,Tan,Cool,Festive Pop
+Office,Lounge,Gold,Deep,Neutral,Office Neutral
+Party,Dress,Silver,Tan,Cool,Glam Dark
+Date,Saree,Grey,Deep,Cool,Date Night Rose
+Photoshoot,Saree,Peach,Medium,Neutral,Soft Pastel
+Club,Skirt,Brown,Medium,Neutral,Bold Jewel
+Gym,Top,Beige,Olive,Cool,Street Cool
+College,Jumpsuit,Yellow,Tan,Cool,Fresh Minimal
+Casual,Lounge,Pink,Olive,Neutral,Street Cool
+Festival,Top,Orange,Medium,Neutral,Festive Pop
+Date,Jumpsuit,Teal,Medium,Neutral,Date Night Rose
+Photoshoot,Skirt,Orange,Olive,Warm,Soft Pastel
+Office,Crop Top,Silver,Tan,Warm,Office Neutral
+Date,Crop Top,Black,Olive,Cool,Date Night Rose
+Beach,Dress,Grey,Medium,Cool,Beach Bright
+Club,Top,Peach,Olive,Warm,Bold Jewel
+Date,Hoodie,Gold,Olive,Warm,Date Night Rose
+Beach,Crop Top,Yellow,Fair,Warm,Beach Bright
+Date,Saree,Blue,Olive,Cool,Date Night Rose
+Club,Top,Peach,Fair,Cool,Bold Jewel
+Photoshoot,Saree,Gold,Fair,Warm,Soft Pastel
+Gym,Saree,Emerald,Fair,Warm,Street Cool
+Festival,Lounge,Mint,Deep,Warm,Festive Pop
+Gym,Crop Top,Silver,Olive,Neutral,Street Cool
+Date,Jeans,Grey,Tan,Neutral,Date Night Rose
+Date,Saree,Turquoise,Tan,Warm,Date Night Rose
+Photoshoot,Jeans,Pink,Olive,Warm,Soft Pastel
+Club,Jumpsuit,Brown,Deep,Warm,Bold Jewel
+Festival,Lounge,Beige,Fair,Neutral,Festive Pop
+Photoshoot,Blazer,Gold,Deep,Cool,Soft Pastel
+Casual,Blazer,Coral,Tan,Warm,Street Cool
+Casual,Lehenga,Grey,Tan,Cool,Street Cool
+Date,Lounge,Maroon,Medium,Neutral,Date Night Rose
+Party,Top,Pink,Fair,Warm,Glam Dark
+Party,Dress,Teal,Medium,Warm,Glam Dark
+Date,Saree,Blue,Tan,Warm,Date Night Rose
+Wedding,Saree,Cream,Olive,Warm,Festive Pop
+Photoshoot,Blazer,Plum,Deep,Cool,Soft Pastel
+Casual,Blazer,Teal,Medium,Warm,Street Cool
+Party,Lehenga,Emerald,Tan,Neutral,Glam Dark
+Office,Crop Top,Gold,Tan,Neutral,Office Neutral
+Festival,Blazer,Lavender,Tan,Cool,Festive Pop
+Office,Dress,Beige,Deep,Neutral,Office Neutral
+Beach,Lehenga,Red,Deep,Warm,Beach Bright
+Casual,Jeans,Pink,Fair,Cool,Street Cool
+Photoshoot,Lounge,Orange,Tan,Neutral,Soft Pastel
+Wedding,Hoodie,Emerald,Deep,Neutral,Festive Pop
+Festival,Top,Mint,Deep,Warm,Festive Pop
+College,Skirt,Pink,Medium,Warm,Fresh Minimal
+Date,Saree,Silver,Medium,Neutral,Date Night Rose
+Festival,Top,Maroon,Medium,Cool,Festive Pop
+Office,Crop Top,Teal,Fair,Cool,Office Neutral
+Photoshoot,Lehenga,Grey,Olive,Cool,Soft Pastel
+Office,Lehenga,Maroon,Deep,Neutral,Office Neutral
+Beach,Lehenga,Turquoise,Tan,Warm,Beach Bright
+Date,Top,Silver,Deep,Warm,Date Night Rose
+Date,Skirt,Blue,Medium,Cool,Date Night Rose
+College,Lounge,Peach,Deep,Cool,Fresh Minimal
+Photoshoot,Jumpsuit,Orange,Deep,Neutral,Soft Pastel
+Photoshoot,Lehenga,Peach,Olive,Cool,Soft Pastel
+Office,Skirt,Mint,Fair,Cool,Office Neutral
+Casual,Jumpsuit,Lavender,Fair,Cool,Street Cool
+Gym,Blazer,Navy,Tan,Neutral,Street Cool
+Date,Lehenga,Emerald,Deep,Cool,Date Night Rose
+Office,Lehenga,Red,Fair,Neutral,Office Neutral
+Gym,Saree,Peach,Deep,Warm,Street Cool
+College,Jumpsuit,Grey,Deep,Warm,Fresh Minimal
+Wedding,Blazer,Mint,Medium,Neutral,Festive Pop
+Gym,Lehenga,Teal,Fair,Warm,Street Cool
+Club,Saree,Brown,Medium,Warm,Bold Jewel
+Club,Lounge,Peach,Olive,Warm,Bold Jewel
+Date,Top,Black,Deep,Neutral,Date Night Rose
+Casual,Dress,Maroon,Olive,Cool,Street Cool
+Festival,Hoodie,Beige,Fair,Cool,Festive Pop
+Gym,Crop Top,Coral,Tan,Cool,Street Cool
+Photoshoot,Lounge,Beige,Tan,Cool,Soft Pastel
+Club,Lounge,Peach,Tan,Cool,Bold Jewel
+Gym,Skirt,Teal,Olive,Neutral,Street Cool
+College,Top,Lavender,Deep,Cool,Fresh Minimal
+Club,Jeans,Yellow,Tan,Warm,Bold Jewel
+Party,Hoodie,Silver,Deep,Cool,Glam Dark
+Date,Hoodie,Lavender,Olive,Neutral,Date Night Rose
+College,Top,Olive,Tan,Warm,Fresh Minimal
+Date,Dress,Green,Tan,Cool,Date Night Rose
+Office,Crop Top,Grey,Tan,Warm,Office Neutral
+Wedding,Blazer,Pink,Olive,Cool,Festive Pop
+Date,Top,Plum,Deep,Neutral,Date Night Rose
+Beach,Blazer,Silver,Olive,Cool,Beach Bright
+Festival,Lounge,Emerald,Tan,Neutral,Festive Pop
+Gym,Top,Navy,Olive,Cool,Street Cool
+Office,Jeans,Cream,Deep,Warm,Office Neutral
+Photoshoot,Top,Coral,Tan,Neutral,Soft Pastel
+College,Blazer,Turquoise,Fair,Neutral,Fresh Minimal
+Gym,Dress,Grey,Deep,Warm,Street Cool
+Casual,Jeans,Turquoise,Tan,Warm,Street Cool
+Date,Skirt,Black,Tan,Cool,Date Night Rose
+Beach,Jeans,Olive,Deep,Neutral,Beach Bright
+College,Crop Top,Coral,Tan,Warm,Fresh Minimal
+College,Blazer,Brown,Olive,Warm,Fresh Minimal
+Date,Blazer,Turquoise,Medium,Warm,Date Night Rose
+Party,Skirt,Blue,Olive,Warm,Glam Dark
+Office,Lounge,Orange,Tan,Warm,Office Neutral
+Wedding,Lounge,Pink,Medium,Cool,Festive Pop
+Photoshoot,Jeans,Gold,Deep,Warm,Soft Pastel
+Beach,Hoodie,Gold,Olive,Warm,Beach Bright
+College,Saree,Black,Medium,Warm,Fresh Minimal
+College,Skirt,Grey,Fair,Neutral,Fresh Minimal
+Club,Lehenga,Pink,Fair,Warm,Bold Jewel
+Club,Skirt,Mint,Deep,Neutral,Bold Jewel
+College,Jeans,Brown,Medium,Warm,Fresh Minimal
+Gym,Dress,Brown,Medium,Neutral,Street Cool
+Wedding,Hoodie,Cream,Fair,Warm,Festive Pop
+Photoshoot,Crop Top,Emerald,Olive,Cool,Soft Pastel
+Beach,Crop Top,Coral,Deep,Warm,Beach Bright
+Date,Hoodie,Plum,Tan,Neutral,Date Night Rose
+Gym,Blazer,Green,Deep,Warm,Street Cool
+Gym,Skirt,Peach,Fair,Cool,Street Cool
+Office,Crop Top,Olive,Olive,Cool,Office Neutral
+Beach,Saree,White,Fair,Neutral,Beach Bright
+Date,Hoodie,Emerald,Fair,Neutral,Date Night Rose
+Beach,Skirt,Green,Tan,Warm,Beach Bright
+Casual,Hoodie,Black,Deep,Warm,Street Cool
+Party,Jumpsuit,Emerald,Olive,Cool,Glam Dark
+Beach,Blazer,Coral,Olive,Warm,Beach Bright
+Party,Hoodie,Navy,Olive,Neutral,Glam Dark
+Date,Crop Top,Beige,Fair,Neutral,Date Night Rose
+College,Dress,Plum,Deep,Warm,Fresh Minimal
+Wedding,Blazer,Beige,Deep,Warm,Festive Pop
+Beach,Lounge,Pink,Fair,Neutral,Beach Bright
+Party,Crop Top,Olive,Olive,Warm,Glam Dark
+College,Blazer,Turquoise,Olive,Neutral,Fresh Minimal
+Beach,Dress,Lavender,Tan,Warm,Beach Bright
+Date,Saree,Gold,Fair,Neutral,Date Night Rose
+Wedding,Jeans,Brown,Fair,Neutral,Festive Pop
+Casual,Lounge,Brown,Medium,Cool,Street Cool
+Casual,Top,Emerald,Tan,Neutral,Street Cool
+Festival,Skirt,Green,Fair,Cool,Festive Pop
+Date,Dress,Red,Olive,Warm,Date Night Rose
+Date,Lehenga,Mint,Tan,Cool,Date Night Rose
+Party,Blazer,Blue,Medium,Warm,Glam Dark
+Beach,Jumpsuit,Grey,Fair,Cool,Beach Bright
+Gym,Lehenga,Coral,Fair,Cool,Street Cool
+Photoshoot,Lounge,Cream,Olive,Neutral,Soft Pastel
+College,Jumpsuit,Lavender,Tan,Cool,Fresh Minimal
+Gym,Saree,Peach,Medium,Cool,Street Cool
+Casual,Blazer,Orange,Fair,Neutral,Street Cool
+Party,Jeans,Orange,Medium,Neutral,Glam Dark
+Casual,Jeans,Black,Tan,Cool,Street Cool
+College,Lehenga,Turquoise,Olive,Neutral,Fresh Minimal
+Casual,Dress,White,Tan,Cool,Street Cool
+Club,Saree,Emerald,Deep,Warm,Bold Jewel
+Gym,Blazer,Brown,Tan,Cool,Street Cool
+Casual,Saree,Grey,Medium,Cool,Street Cool
+Casual,Jumpsuit,Teal,Fair,Cool,Street Cool
+Date,Lounge,Pink,Medium,Neutral,Date Night Rose
+Beach,Jumpsuit,Grey,Medium,Neutral,Beach Bright
+Club,Hoodie,Olive,Olive,Cool,Bold Jewel
+Beach,Blazer,Lavender,Medium,Warm,Beach Bright
+Date,Blazer,Brown,Olive,Cool,Date Night Rose
+Beach,Blazer,Green,Olive,Cool,Beach Bright
+Office,Skirt,Turquoise,Medium,Neutral,Office Neutral
+Club,Lounge,Mint,Deep,Neutral,Bold Jewel
+Casual,Crop Top,Olive,Medium,Warm,Street Cool
+Photoshoot,Jeans,Gold,Medium,Warm,Soft Pastel
+Party,Dress,Silver,Olive,Neutral,Glam Dark
+Wedding,Jumpsuit,Grey,Tan,Neutral,Festive Pop
+Wedding,Hoodie,Turquoise,Medium,Cool,Festive Pop
+Gym,Lounge,Maroon,Olive,Warm,Street Cool
+Office,Lounge,Mint,Fair,Warm,Office Neutral
+Beach,Jumpsuit,Plum,Deep,Neutral,Beach Bright
+Festival,Lehenga,Yellow,Fair,Warm,Festive Pop
+Office,Saree,Orange,Fair,Warm,Office Neutral
+Gym,Lehenga,Silver,Deep,Cool,Street Cool
+Festival,Crop Top,Emerald,Deep,Warm,Festive Pop
+Beach,Blazer,Beige,Tan,Cool,Beach Bright
+Beach,Blazer,Turquoise,Olive,Neutral,Beach Bright
+Party,Lounge,Cream,Tan,Warm,Glam Dark
+Beach,Skirt,Pink,Tan,Warm,Beach Bright
+Gym,Crop Top,Emerald,Tan,Cool,Street Cool
+College,Saree,Teal,Fair,Cool,Fresh Minimal
+Beach,Lehenga,Grey,Deep,Neutral,Beach Bright
+Office,Lehenga,Turquoise,Olive,Cool,Office Neutral
+Club,Top,Navy,Fair,Neutral,Bold Jewel
+Beach,Top,Navy,Tan,Neutral,Beach Bright
+Club,Skirt,Beige,Medium,Warm,Bold Jewel
+Photoshoot,Lounge,White,Fair,Cool,Soft Pastel
+Gym,Dress,Lavender,Tan,Neutral,Street Cool
+Wedding,Jeans,Mint,Olive,Cool,Festive Pop
+Photoshoot,Hoodie,Olive,Olive,Cool,Soft Pastel
+Office,Lehenga,Black,Olive,Neutral,Office Neutral
+Photoshoot,Crop Top,Black,Olive,Cool,Soft Pastel
+Casual,Saree,Grey,Medium,Cool,Street Cool
+Date,Lehenga,Gold,Deep,Cool,Date Night Rose
+Gym,Blazer,Turquoise,Olive,Cool,Street Cool
+Office,Lehenga,Mint,Deep,Neutral,Office Neutral
+Photoshoot,Lehenga,Silver,Olive,Neutral,Soft Pastel
+Office,Crop Top,White,Fair,Warm,Office Neutral
+Date,Jeans,Lavender,Fair,Neutral,Date Night Rose
+Club,Jumpsuit,Gold,Olive,Cool,Bold Jewel
+Gym,Lounge,Blue,Tan,Neutral,Street Cool
+Office,Lehenga,Blue,Tan,Cool,Office Neutral
+Photoshoot,Lehenga,Turquoise,Olive,Cool,Soft Pastel
+College,Jeans,Pink,Olive,Cool,Fresh Minimal
+College,Lehenga,Olive,Fair,Warm,Fresh Minimal
+Casual,Hoodie,Yellow,Fair,Warm,Street Cool
+Photoshoot,Hoodie,Peach,Fair,Warm,Soft Pastel
+Festival,Skirt,Gold,Medium,Neutral,Festive Pop
+Date,Skirt,Red,Fair,Neutral,Date Night Rose
+Wedding,Crop Top,Yellow,Fair,Warm,Festive Pop
+Club,Skirt,Green,Tan,Neutral,Bold Jewel
+Festival,Top,Plum,Fair,Warm,Festive Pop
+Beach,Dress,Olive,Deep,Neutral,Beach Bright
+Beach,Jeans,Teal,Deep,Neutral,Beach Bright
+Casual,Top,Plum,Medium,Neutral,Street Cool
+Wedding,Top,Orange,Tan,Warm,Festive Pop
+Photoshoot,Lehenga,Black,Olive,Cool,Soft Pastel
+College,Top,Olive,Deep,Warm,Fresh Minimal
+Festival,Hoodie,Maroon,Tan,Warm,Festive Pop
+Festival,Lounge,Grey,Deep,Warm,Festive Pop
+College,Lehenga,Navy,Olive,Neutral,Fresh Minimal
+Photoshoot,Dress,Brown,Olive,Warm,Soft Pastel
+Club,Jumpsuit,Peach,Olive,Warm,Bold Jewel
+Beach,Hoodie,Lavender,Medium,Cool,Beach Bright
+Beach,Hoodie,Cream,Medium,Warm,Beach Bright
+Festival,Top,Black,Medium,Cool,Festive Pop
+Club,Crop Top,Red,Olive,Neutral,Bold Jewel
+Photoshoot,Hoodie,White,Tan,Cool,Soft Pastel
+Club,Jumpsuit,Orange,Fair,Neutral,Bold Jewel
+Office,Skirt,Brown,Deep,Warm,Office Neutral
+Festival,Crop Top,Olive,Medium,Cool,Festive Pop
+Casual,Jumpsuit,Teal,Tan,Warm,Street Cool
+Party,Jeans,Coral,Medium,Cool,Glam Dark
+Date,Saree,White,Deep,Warm,Date Night Rose
+Wedding,Blazer,Black,Medium,Neutral,Festive Pop
+Party,Skirt,Olive,Tan,Neutral,Glam Dark
+College,Dress,Navy,Fair,Cool,Fresh Minimal
+Office,Blazer,White,Fair,Warm,Office Neutral
+Party,Blazer,Grey,Tan,Cool,Glam Dark
+Office,Skirt,Navy,Fair,Cool,Office Neutral
+Gym,Crop Top,Mint,Deep,Warm,Street Cool
+Office,Jumpsuit,Plum,Deep,Cool,Office Neutral
+Wedding,Blazer,Yellow,Medium,Neutral,Festive Pop
+Beach,Hoodie,Emerald,Deep,Neutral,Beach Bright
+Photoshoot,Skirt,Silver,Olive,Cool,Soft Pastel
+Office,Hoodie,Gold,Fair,Cool,Office Neutral
+Wedding,Skirt,Olive,Medium,Cool,Festive Pop
+Casual,Lounge,Peach,Olive,Cool,Street Cool
+Date,Crop Top,Orange,Medium,Neutral,Date Night Rose
+Festival,Jumpsuit,Orange,Fair,Cool,Festive Pop
+Beach,Saree,Maroon,Tan,Warm,Beach Bright
+Gym,Hoodie,Coral,Medium,Warm,Street Cool
+Club,Lounge,Mint,Medium,Warm,Bold Jewel
+Date,Top,Olive,Deep,Warm,Date Night Rose
+Date,Jumpsuit,Navy,Fair,Warm,Date Night Rose
+Casual,Jeans,Teal,Fair,Cool,Street Cool
+Wedding,Jumpsuit,Emerald,Olive,Neutral,Festive Pop
+Gym,Crop Top,Gold,Medium,Neutral,Street Cool
+Casual,Lehenga,White,Tan,Neutral,Street Cool
+Wedding,Skirt,Cream,Deep,Warm,Festive Pop
+Club,Saree,Blue,Fair,Warm,Bold Jewel
+Wedding,Blazer,Orange,Medium,Cool,Festive Pop
+Club,Crop Top,Emerald,Tan,Cool,Bold Jewel
+Beach,Dress,Yellow,Olive,Warm,Beach Bright
+Gym,Jeans,Olive,Olive,Cool,Street Cool
+Gym,Lehenga,Olive,Medium,Neutral,Street Cool
+Club,Lounge,Silver,Fair,Cool,Bold Jewel
+College,Saree,Turquoise,Medium,Neutral,Fresh Minimal
+Photoshoot,Saree,Yellow,Tan,Warm,Soft Pastel
+Beach,Lehenga,Emerald,Deep,Warm,Beach Bright
+Gym,Crop Top,Green,Fair,Warm,Street Cool
+Casual,Hoodie,Emerald,Fair,Neutral,Street Cool
+Wedding,Blazer,Orange,Fair,Warm,Festive Pop
+Office,Saree,White,Olive,Warm,Office Neutral
+Party,Saree,Cream,Fair,Warm,Glam Dark
+Date,Hoodie,Teal,Medium,Cool,Date Night Rose
+Gym,Blazer,Pink,Deep,Warm,Street Cool
+Office,Skirt,Emerald,Deep,Neutral,Office Neutral
+Gym,Saree,Red,Olive,Neutral,Street Cool
+Office,Skirt,Plum,Tan,Cool,Office Neutral
+Beach,Jeans,Cream,Olive,Neutral,Beach Bright
+Party,Blazer,Yellow,Medium,Neutral,Glam Dark
+Festival,Lehenga,Cream,Medium,Cool,Festive Pop
+Club,Saree,Yellow,Olive,Neutral,Bold Jewel
+Photoshoot,Jumpsuit,White,Medium,Cool,Soft Pastel
+Gym,Dress,Teal,Medium,Neutral,Street Cool
+Gym,Jumpsuit,Grey,Fair,Cool,Street Cool
+College,Lehenga,Silver,Olive,Cool,Fresh Minimal
+Party,Jeans,Peach,Tan,Cool,Glam Dark
+Wedding,Crop Top,Silver,Tan,Neutral,Festive Pop
+Date,Skirt,Red,Medium,Warm,Date Night Rose
+Office,Blazer,Emerald,Deep,Cool,Office Neutral
+Party,Crop Top,Coral,Tan,Neutral,Glam Dark
+Photoshoot,Blazer,Mint,Tan,Warm,Soft Pastel
+Club,Skirt,Olive,Deep,Warm,Bold Jewel
+Date,Saree,Emerald,Fair,Cool,Date Night Rose
+Photoshoot,Jumpsuit,Orange,Olive,Cool,Soft Pastel
+Office,Hoodie,Emerald,Olive,Warm,Office Neutral
+Club,Crop Top,Olive,Olive,Neutral,Bold Jewel
+Photoshoot,Lounge,Green,Olive,Warm,Soft Pastel
+Casual,Top,Blue,Fair,Neutral,Street Cool
+Photoshoot,Lounge,Grey,Fair,Neutral,Soft Pastel
+College,Skirt,Maroon,Olive,Neutral,Fresh Minimal
+Gym,Lounge,Teal,Fair,Warm,Street Cool
+College,Top,Beige,Olive,Cool,Fresh Minimal
+Beach,Skirt,Green,Tan,Warm,Beach Bright
+Party,Lehenga,Maroon,Tan,Neutral,Glam Dark
+Wedding,Lehenga,Blue,Fair,Neutral,Festive Pop
+Club,Skirt,Lavender,Fair,Cool,Bold Jewel
+Gym,Skirt,Orange,Olive,Warm,Street Cool
+Party,Lounge,Mint,Fair,Neutral,Glam Dark
+Casual,Hoodie,Coral,Olive,Neutral,Street Cool
+Photoshoot,Lehenga,White,Deep,Cool,Soft Pastel
+Date,Saree,Green,Tan,Cool,Date Night Rose
+Gym,Top,Emerald,Tan,Warm,Street Cool
+Festival,Dress,Red,Olive,Neutral,Festive Pop
+Beach,Top,Silver,Tan,Cool,Beach Bright
+Beach,Lounge,Brown,Deep,Warm,Beach Bright
+College,Top,Maroon,Olive,Cool,Fresh Minimal
+College,Skirt,Plum,Medium,Cool,Fresh Minimal
+College,Skirt,Beige,Tan,Cool,Fresh Minimal
+Club,Jeans,Maroon,Olive,Warm,Bold Jewel
+Photoshoot,Crop Top,Cream,Olive,Neutral,Soft Pastel
+Beach,Jumpsuit,Lavender,Fair,Neutral,Beach Bright
+Beach,Lounge,Black,Olive,Warm,Beach Bright
+Photoshoot,Top,Maroon,Medium,Warm,Soft Pastel
+Gym,Skirt,Mint,Medium,Neutral,Street Cool
+Date,Jeans,Red,Tan,Neutral,Date Night Rose
+Date,Lounge,Blue,Tan,Cool,Date Night Rose
+Date,Skirt,Olive,Fair,Warm,Date Night Rose
+College,Jumpsuit,Green,Deep,Cool,Fresh Minimal
+Photoshoot,Lehenga,Grey,Tan,Neutral,Soft Pastel
+Party,Crop Top,Lavender,Olive,Neutral,Glam Dark
+Date,Hoodie,Pink,Fair,Neutral,Date Night Rose
+Club,Blazer,Navy,Medium,Warm,Bold Jewel
+Festival,Skirt,Pink,Fair,Cool,Festive Pop
+Club,Skirt,Lavender,Tan,Neutral,Bold Jewel
+Club,Jeans,Red,Fair,Warm,Bold Jewel
+Office,Lehenga,Plum,Medium,Neutral,Office Neutral
+Club,Crop Top,White,Deep,Neutral,Bold Jewel
+Photoshoot,Jeans,Blue,Deep,Neutral,Soft Pastel
+Party,Top,Olive,Tan,Neutral,Glam Dark
+College,Jumpsuit,Lavender,Olive,Neutral,Fresh Minimal
+Festival,Skirt,Navy,Tan,Neutral,Festive Pop
+Wedding,Lehenga,Coral,Tan,Warm,Festive Pop
+Gym,Lounge,Turquoise,Fair,Cool,Street Cool
+College,Blazer,Maroon,Medium,Neutral,Fresh Minimal
+Casual,Jumpsuit,Plum,Tan,Cool,Street Cool
+Beach,Jumpsuit,Navy,Tan,Neutral,Beach Bright
+Wedding,Lehenga,Maroon,Tan,Warm,Festive Pop
+Beach,Top,Navy,Medium,Cool,Beach Bright
+Gym,Blazer,Cream,Medium,Neutral,Street Cool
+Office,Blazer,Emerald,Fair,Cool,Office Neutral
+Wedding,Lehenga,Silver,Deep,Cool,Festive Pop
+Gym,Jeans,Teal,Medium,Neutral,Street Cool
+Photoshoot,Top,Silver,Medium,Cool,Soft Pastel
+Gym,Jumpsuit,Peach,Fair,Cool,Street Cool
+Wedding,Lehenga,Navy,Medium,Cool,Festive Pop
+Club,Jeans,Silver,Fair,Warm,Bold Jewel
+Casual,Saree,Teal,Tan,Neutral,Street Cool
+College,Skirt,Lavender,Deep,Neutral,Fresh Minimal
+Beach,Jumpsuit,Teal,Medium,Warm,Beach Bright
+Gym,Top,Mint,Deep,Cool,Street Cool
+Photoshoot,Saree,Beige,Deep,Warm,Soft Pastel
+Party,Dress,Olive,Medium,Neutral,Glam Dark
+Party,Skirt,Pink,Deep,Warm,Glam Dark
+Party,Blazer,Maroon,Olive,Cool,Glam Dark
+Wedding,Top,Coral,Tan,Warm,Festive Pop
+Club,Lounge,Coral,Olive,Warm,Bold Jewel
+Beach,Lehenga,Emerald,Fair,Cool,Beach Bright
+Gym,Jumpsuit,Maroon,Deep,Neutral,Street Cool
+Festival,Jumpsuit,Maroon,Tan,Warm,Festive Pop
+College,Lehenga,Teal,Medium,Neutral,Fresh Minimal
+Office,Hoodie,Beige,Deep,Cool,Office Neutral
+Casual,Jumpsuit,Red,Tan,Neutral,Street Cool
+Festival,Skirt,Brown,Tan,Neutral,Festive Pop
+Date,Lehenga,Olive,Deep,Cool,Date Night Rose
+Festival,Skirt,Teal,Medium,Cool,Festive Pop
+Club,Lounge,Pink,Fair,Cool,Bold Jewel
+Party,Lounge,Lavender,Medium,Warm,Glam Dark
+Wedding,Skirt,Silver,Tan,Warm,Festive Pop
+Wedding,Jeans,Olive,Tan,Warm,Festive Pop
+Photoshoot,Crop Top,Yellow,Fair,Cool,Soft Pastel
+Photoshoot,Lehenga,Black,Olive,Cool,Soft Pastel
+Festival,Saree,Plum,Olive,Cool,Festive Pop
+Office,Hoodie,Brown,Medium,Neutral,Office Neutral
+Wedding,Skirt,Brown,Tan,Cool,Festive Pop
+Club,Hoodie,Navy,Fair,Warm,Bold Jewel
+Party,Top,Pink,Tan,Neutral,Glam Dark
+Date,Lehenga,Olive,Olive,Warm,Date Night Rose
+Wedding,Jeans,Coral,Olive,Warm,Festive Pop
+Club,Jumpsuit,Pink,Deep,Cool,Bold Jewel
+Festival,Skirt,Emerald,Deep,Warm,Festive Pop
+College,Lounge,Grey,Deep,Neutral,Fresh Minimal
+Party,Lehenga,Blue,Medium,Warm,Glam Dark
+Office,Hoodie,Red,Medium,Cool,Office Neutral
+Date,Crop Top,Emerald,Tan,Cool,Date Night Rose
+Casual,Lehenga,Plum,Fair,Cool,Street Cool
+Club,Hoodie,Green,Deep,Warm,Bold Jewel
+Gym,Hoodie,Emerald,Tan,Warm,Street Cool
+Wedding,Crop Top,Blue,Deep,Cool,Festive Pop
+Beach,Crop Top,Orange,Deep,Cool,Beach Bright
+Photoshoot,Saree,Peach,Deep,Cool,Soft Pastel
+Casual,Saree,Mint,Fair,Warm,Street Cool
+Wedding,Lehenga,Black,Deep,Cool,Festive Pop
+Beach,Crop Top,Brown,Deep,Warm,Beach Bright
+Festival,Crop Top,Gold,Olive,Cool,Festive Pop
+Gym,Dress,Navy,Deep,Neutral,Street Cool
+Casual,Crop Top,Olive,Olive,Warm,Street Cool
+Date,Saree,Lavender,Fair,Cool,Date Night Rose
+Wedding,Crop Top,Maroon,Medium,Neutral,Festive Pop
+Party,Crop Top,Plum,Tan,Cool,Glam Dark
+Office,Hoodie,Navy,Olive,Warm,Office Neutral
+Date,Lehenga,Gold,Tan,Cool,Date Night Rose
+Wedding,Blazer,Teal,Tan,Cool,Festive Pop
+Party,Lounge,Olive,Deep,Warm,Glam Dark
+Photoshoot,Hoodie,Navy,Fair,Neutral,Soft Pastel
+Gym,Jeans,Yellow,Medium,Warm,Street Cool
+Date,Jeans,Green,Fair,Warm,Date Night Rose
+Beach,Crop Top,Peach,Tan,Neutral,Beach Bright
+Office,Lounge,Gold,Deep,Cool,Office Neutral
+Beach,Lehenga,Emerald,Fair,Warm,Beach Bright
+Wedding,Jeans,White,Fair,Neutral,Festive Pop
+Festival,Dress,Yellow,Olive,Warm,Festive Pop
+Date,Dress,Orange,Fair,Cool,Date Night Rose
+Date,Crop Top,Olive,Fair,Neutral,Date Night Rose
+Gym,Top,White,Medium,Neutral,Street Cool
+Date,Lehenga,Navy,Olive,Neutral,Date Night Rose
+College,Lounge,Pink,Fair,Neutral,Fresh Minimal
+Casual,Jeans,White,Olive,Cool,Street Cool
+Beach,Lehenga,Gold,Deep,Neutral,Beach Bright
+College,Dress,Navy,Olive,Warm,Fresh Minimal
+Date,Jeans,Silver,Deep,Neutral,Date Night Rose
+Casual,Saree,Maroon,Deep,Warm,Street Cool
+Gym,Saree,Silver,Medium,Neutral,Street Cool
+Festival,Skirt,Black,Medium,Neutral,Festive Pop
+College,Blazer,Yellow,Medium,Warm,Fresh Minimal
+College,Jeans,Blue,Fair,Warm,Fresh Minimal
+Office,Jumpsuit,Orange,Deep,Cool,Office Neutral
+Club,Top,Yellow,Medium,Neutral,Bold Jewel
+Casual,Lehenga,Peach,Fair,Cool,Street Cool
+Festival,Saree,Green,Fair,Neutral,Festive Pop
+Gym,Crop Top,Mint,Tan,Neutral,Street Cool
+Wedding,Jeans,White,Tan,Cool,Festive Pop
+Club,Top,Peach,Tan,Cool,Bold Jewel
+Festival,Blazer,Black,Fair,Cool,Festive Pop
+Festival,Blazer,Lavender,Medium,Warm,Festive Pop
+Party,Dress,Coral,Olive,Cool,Glam Dark
+Date,Jeans,Pink,Medium,Warm,Date Night Rose
+Office,Blazer,Blue,Tan,Cool,Office Neutral
+Office,Skirt,Blue,Olive,Neutral,Office Neutral
+Gym,Crop Top,Turquoise,Deep,Warm,Street Cool
+Beach,Lehenga,Pink,Deep,Warm,Beach Bright
+Wedding,Crop Top,Brown,Olive,Neutral,Festive Pop
+Casual,Skirt,Grey,Deep,Warm,Street Cool
+College,Dress,Coral,Olive,Neutral,Fresh Minimal
+College,Jumpsuit,White,Medium,Neutral,Fresh Minimal
+College,Skirt,Orange,Tan,Neutral,Fresh Minimal
+Photoshoot,Crop Top,Silver,Fair,Warm,Soft Pastel
+Gym,Crop Top,Coral,Tan,Cool,Street Cool
+Festival,Jeans,Peach,Olive,Warm,Festive Pop
+Office,Saree,Olive,Olive,Cool,Office Neutral
+College,Lounge,Mint,Deep,Neutral,Fresh Minimal
+Casual,Crop Top,Silver,Fair,Warm,Street Cool
+Festival,Skirt,Yellow,Tan,Neutral,Festive Pop
+Club,Crop Top,Turquoise,Medium,Warm,Bold Jewel
+Photoshoot,Jeans,Cream,Fair,Warm,Soft Pastel
+Club,Hoodie,Peach,Tan,Neutral,Bold Jewel
+Office,Jeans,Beige,Olive,Cool,Office Neutral
+Beach,Blazer,Lavender,Deep,Cool,Beach Bright
+Wedding,Skirt,Plum,Deep,Warm,Festive Pop
+Casual,Dress,Red,Fair,Warm,Street Cool
+Casual,Hoodie,Gold,Tan,Neutral,Street Cool
+Festival,Saree,Turquoise,Olive,Neutral,Festive Pop
+Club,Jeans,Olive,Deep,Neutral,Bold Jewel
+Date,Jeans,Pink,Fair,Neutral,Date Night Rose
+Party,Crop Top,Grey,Fair,Warm,Glam Dark
+Beach,Hoodie,Navy,Fair,Neutral,Beach Bright
+Casual,Crop Top,Grey,Deep,Cool,Street Cool
+Club,Skirt,Teal,Deep,Cool,Bold Jewel
+College,Hoodie,Coral,Fair,Warm,Fresh Minimal
+Wedding,Jumpsuit,Plum,Deep,Cool,Festive Pop
+Wedding,Dress,Silver,Olive,Warm,Festive Pop
+Club,Skirt,Peach,Medium,Neutral,Bold Jewel
+Photoshoot,Lehenga,Turquoise,Deep,Neutral,Soft Pastel
+Party,Saree,Plum,Fair,Warm,Glam Dark
+Gym,Lounge,Peach,Medium,Warm,Street Cool
+Photoshoot,Crop Top,Emerald,Tan,Cool,Soft Pastel
+Gym,Dress,Red,Deep,Neutral,Street Cool
+Club,Jeans,Mint,Deep,Neutral,Bold Jewel
+Wedding,Blazer,Peach,Olive,Cool,Festive Pop
+Beach,Dress,Teal,Olive,Cool,Beach Bright
+Casual,Hoodie,Beige,Fair,Cool,Street Cool
+Wedding,Lehenga,Cream,Deep,Neutral,Festive Pop
+Club,Jumpsuit,Plum,Medium,Neutral,Bold Jewel
+Party,Blazer,Turquoise,Fair,Warm,Glam Dark
+Beach,Lounge,Olive,Medium,Neutral,Beach Bright
+Club,Lounge,Navy,Tan,Neutral,Bold Jewel
+College,Jeans,Beige,Olive,Cool,Fresh Minimal
+College,Lehenga,Silver,Fair,Neutral,Fresh Minimal
+Beach,Lehenga,Black,Medium,Warm,Beach Bright
+Beach,Blazer,Maroon,Fair,Cool,Beach Bright
+College,Jumpsuit,Peach,Fair,Warm,Fresh Minimal
+College,Crop Top,Red,Fair,Neutral,Fresh Minimal
+Gym,Crop Top,Green,Deep,Warm,Street Cool
+Beach,Jeans,White,Tan,Warm,Beach Bright
+Beach,Blazer,Olive,Medium,Cool,Beach Bright
+Club,Jumpsuit,Silver,Deep,Warm,Bold Jewel
+Photoshoot,Dress,Brown,Olive,Warm,Soft Pastel
+Beach,Jumpsuit,White,Olive,Warm,Beach Bright
+Party,Top,Grey,Fair,Cool,Glam Dark
+Club,Lounge,Maroon,Olive,Warm,Bold Jewel
+Photoshoot,Jumpsuit,Teal,Fair,Cool,Soft Pastel
+Wedding,Lounge,Emerald,Medium,Neutral,Festive Pop
+Beach,Dress,Pink,Fair,Neutral,Beach Bright
+College,Crop Top,Gold,Deep,Warm,Fresh Minimal
+Beach,Jeans,Emerald,Tan,Neutral,Beach Bright
+Date,Hoodie,Brown,Deep,Neutral,Date Night Rose
+Casual,Skirt,Grey,Tan,Cool,Street Cool
+Party,Top,Green,Medium,Warm,Glam Dark
+Date,Blazer,Olive,Olive,Cool,Date Night Rose
+Gym,Lehenga,Yellow,Deep,Warm,Street Cool
+Wedding,Jeans,Silver,Fair,Warm,Festive Pop
+Photoshoot,Blazer,Maroon,Olive,Neutral,Soft Pastel
+Date,Dress,Teal,Olive,Neutral,Date Night Rose
+Wedding,Jeans,Emerald,Medium,Cool,Festive Pop
+Beach,Crop Top,Blue,Medium,Neutral,Beach Bright
+Beach,Hoodie,Pink,Medium,Neutral,Beach Bright
+Office,Saree,Brown,Medium,Cool,Office Neutral
+Wedding,Jumpsuit,Yellow,Deep,Neutral,Festive Pop
+Wedding,Crop Top,Pink,Fair,Cool,Festive Pop
+Festival,Lehenga,Pink,Medium,Warm,Festive Pop
+Gym,Lounge,Grey,Deep,Cool,Street Cool
+Office,Jeans,Orange,Medium,Neutral,Office Neutral
+College,Jeans,Orange,Tan,Cool,Fresh Minimal
+Party,Lounge,Yellow,Deep,Cool,Glam Dark
+Gym,Skirt,Plum,Deep,Cool,Street Cool
+Casual,Lounge,Pink,Deep,Cool,Street Cool
+Photoshoot,Crop Top,Mint,Tan,Warm,Soft Pastel
+Wedding,Jeans,Cream,Deep,Neutral,Festive Pop
